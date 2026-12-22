@@ -2,7 +2,7 @@
 const SITE = {
   titre: "Les murmures du terroir",
   intro: "Récits, savoir-faire et ambiances du terroir.",
-  credit: "Version d'essai : fiches fictives et voix de synthèse."
+  credit: "Les quatre premières fiches sont des exemples fictifs."
 };
 
 // ─── Un bloc { ... } par enregistrement ───
@@ -27,10 +27,10 @@ const SONS = [
     transcription: "Ceci est un extrait de démonstration. Ici, une ancienne raconterait la fondation du village." },
   { id: "la-terre-hope-or-not", fichier: "audio/Agriculteur.m4a", photo: "", titre: "La terre hope or not",
     theme: "Savoir-faire", lieu: "Youtou", langue: "Français", date: "2023", duree: "8:54",
-    description: "L'agriculteur fait-elle toujours virvre son homme au mmoment où les jeunes sénégalais déserte.",
+    description: "L'agriculture fait-elle toujours vivre son homme, au moment où les jeunes Sénégalais désertent ?",
     transcription: "" },
-  { id: "le-pastoralisme-en-danger", fichier: "audio/Berger.m4a", photo: "photos/Berger.jpeg", titre: "Le pastoralisme en danger",
+  { id: "le-pastoralisme-en-danger", fichier: "audio/Berger.m4a", photo: "", titre: "Le pastoralisme en danger",
     theme: "Récits", lieu: "Podor", langue: "Français", date: "2022", duree: "3:21",
-    description: "Le pastoralisme au Sénégal  [Début de la mise en surbrillance] est un système d'élevage extensif et mobile — souvent transhumant — qui structure l'économie rurale, la sécurité alimentaire et l'occupation des espace",
+    description: "Au Sénégal, le pastoralisme est un élevage extensif et mobile, souvent transhumant, essentiel à l'économie rurale et à la sécurité alimentaire.",
     transcription: "" }
 ];
